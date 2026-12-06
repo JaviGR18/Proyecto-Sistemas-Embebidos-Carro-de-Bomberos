@@ -67,6 +67,8 @@ El carrito envía por BLE cada 500 ms una línea como `T23,H49,G122,F0`:
 - Regulador de voltaje step-down ajustable
 - Mini bomba de agua sumergible (3-6V)
 - Batería de 12V, power bank
+- Manguera de agua
+- Cargador de 14v
 
 ## Conexiones
 
