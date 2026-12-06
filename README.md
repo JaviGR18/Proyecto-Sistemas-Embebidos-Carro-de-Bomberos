@@ -56,7 +56,7 @@ El carrito envía por BLE cada 500 ms una línea como `T23,H49,G122,F0`:
 | `G` | Humo/gas (0 a 4095) |
 | `F` | Flama (0 = no, 1 = sí) |
 
-## Hardware
+## Material
 
 - 2 × ESP32 DevKit
 - Puente H y 2 motores (movimiento del carrito)
@@ -66,7 +66,7 @@ El carrito envía por BLE cada 500 ms una línea como `T23,H49,G122,F0`:
 - Módulo de 2 relevadores 5V (HW-383)
 - Regulador de voltaje step-down ajustable
 - Mini bomba de agua sumergible (3-6V)
-- Batería de 12V, power bank, diodo 1N4007 y 2 resistencias (10k y 20k)
+- Batería de 12V, power bank
 
 ## Conexiones
 
